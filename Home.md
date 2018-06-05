@@ -27,7 +27,7 @@ This step reads the contents of the preprocessed model and outputs them in json 
    + edu.uiowa.chart.state.StateParser.parse: This function receives the label string of state and returns an object containing state actions.
    + edu.uiowa.chart.transition.TransitionParser.parse: This function receives the label string of a transition and returns an object that contains its event, condition, condition action and transition action.  
 
-The source code for ```src/frondEnd/IR/utils/ChartParser.jar``` is written in Java and is located in ```src/frontEnd/IR/utils/ChartParser```
+The source code for ```src/frondEnd/IR/utils/ChartParser.jar``` is written in Java and is located [here](https://github.com/coco-team/cocoSim2/tree/master/src/frontEnd/IR/utils/ChartParser)
 
 ## MiddleEnd 
 

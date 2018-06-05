@@ -8,7 +8,12 @@ All front end code is located inside src/frontEnd directory. It consists of 2 ma
 
 ### Preprocessing  (PP)
 
-In this step complex Simulink blocks are simplified and replaced with basic blocks that can be handled by the translator to Lustre. 
+In this step complex Simulink blocks are simplified and replaced with basic blocks that can be handled by the translator to Lustre. The PP consists of:
+
++ ```src/pp/cocosim_pp.m: processes a Simulink model in order to make it simpler for the translator. It changes complex blocks into simple blocks that are supported by the translator. The function receives three arguments:
+   + file_name : the path of the mdl or slx file
+   + constant_file : the path of the .m file which gives the values of constants used in the model
+   + Options: (to be completed)
 
 ### Internal representation (IR)
 

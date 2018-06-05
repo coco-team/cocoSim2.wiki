@@ -1,6 +1,6 @@
 # CoCoSim Documentation
 
-# CoCoSim Architecture
+# Verification
 ![](https://github.com/coco-team/cocoSim2/blob/master/doc/images/generalArchitecture.png)
 ## Front end
 ### Preprocessing  (PP)

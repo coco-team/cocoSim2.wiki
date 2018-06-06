@@ -1,4 +1,3 @@
-# FrontEnd
 
 All front end code is located inside src/frontEnd directory. It consists of 2 main steps preprocessing and generating the internal representation. 
 

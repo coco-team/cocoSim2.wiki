@@ -1,0 +1,1 @@
+All backEnd code is located inside src/backEnd directory. Currently there are 2 implementations:

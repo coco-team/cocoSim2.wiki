@@ -21,12 +21,12 @@ This implementation supports contracts and compositional analysis. Currently it 
   + Reads corresponding properties from the xml file and group them using the tags `AnalysisStart` and `AnalysisStop`. There are special cases to be handled:
     + `_one_mode_active` property is not available in the mapping file. Therefore, it is mapped to the validator block of its contract
     + If the property is falsifiable (CEX), the counter example is read from the XML file. 
-+ Saves the result in a model variable called `verificationResults`.
-+ Calls [displayVerificationResults](https://github.com/coco-team/cocoSim2/wiki/Back-End/_edit#srcbackendverificationcocospecverifyutilsdisplayverificationresultsm) to display the verification results. 
+  + Saves the result in a model variable called `verificationResults`.
+  + Calls [displayVerificationResults](https://github.com/coco-team/cocoSim2/wiki/Back-End/_edit#displayverificationresultsm) to display the verification results. 
 
 ## `src/backEnd/cocoSpecVerify/utils`
 
-### `src/backEnd/verification/cocoSpecVerify/utils/displayVerificationResults.m`
+### `displayVerificationResults.m`
 
 # `src/backEnd/lustreVerify`
 [to be completed]

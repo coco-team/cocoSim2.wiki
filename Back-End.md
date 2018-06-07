@@ -66,10 +66,25 @@ This function receives 2 indices: the first for verification analysis and the se
 + Displays each node as a table starting from the last node down to the first node as follows:
   + Sets column names to be the time steps of the counter example.
   + Sets the row names to be the name of stream + the class(input, local, output) of the stream. 
-  + Sets the table name to be the origin path of the property
-  + Sets the data of the table to be the streams data
-+ Adds a sliders to scroll up and down
+  + Sets the table name to be the origin path of the property.
+  + Sets the data of the table to be the streams data.
++ Adds a sliders to scroll up and down.
 
+
+### `displayCexHtmlTables.m`
+This function receives 2 indices: the first for verification analysis and the second for the property in that analysis. The function displays the property counter example using HTML tables as follows:
+
++ Reads the property structures and the counter example stored in the model workspace.
++ Flattens all nodes in the counter example which are stored recursively. 
++ Builds a Matlab struct named `property`  from the counter example. 
+  + Sets column names to be the time steps of the counter example.
+  + Sets the row names to be the name of stream + the class(input, local, output) of the stream. 
+  + Sets the table name to be the origin path of the property.
+  + Sets the data of the table to be the streams data.
++ Reads the content of the file [`cexTemplate.html`](https://github.com/coco-team/cocoSim2/blob/master/src/backEnd/verification/cocoSpecVerify/utils/html/cexTemplate.html).
++ Replaces `[(property)]` with the json encoding of `property`,  and  saves the results into a temporary files. 
++ Adds the requierd css and js files to the temporary folder. 
++ Opens the html file using MATLAB Web browser. 
 
 # `src/backEnd/lustreVerify`
 [to be completed]

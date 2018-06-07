@@ -4,8 +4,19 @@ All backEnd code is located inside src/backEnd directory.
 
 ## `src/backEnd/common/Kind2Utils.m`
 
-### `Kind2Utils.verify`
+This class contains common functions that are related to Kind2 model checker. 
 
+### `Kind2Utils.verify`
+This function receives a path to Lustre file and arguments for Kind2. Then it invokes kind2 binary based on the user preferences (local, docker, or kind2 web service). Finally it returns the raw XML output of Kind2. 
+
+### `Kind2Utils.simulate`
+This function receives a path to Lustre file and a path to the input file for the interpreter. Then it invokes kind2 binary based on the user preferences (local, docker, or kind2 web service). Finally it returns raw the XML output of Kind2. 
+
+### `Kind2Utils.parseSimulation`
+
+`Kind2Utils.simulate` returns the raw XML output of kind2. `Kind2Utils.parseSimulation` parses the XML into MATLAB structure. 
+
+# Verification
 Currently there are 2 implementations for verification: `src/backEnd/cocoSpecVerify` and `src/backEnd/lustreVerify`. 
 
 # `src/backEnd/cocoSpecVerify`

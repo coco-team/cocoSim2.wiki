@@ -28,5 +28,17 @@ This implementation supports contracts and compositional analysis. Currently it 
 
 ### `displayVerificationResults.m`
 
+This function receives as arguments the verification results and a map for compositional analysis which stores the current selected analyses. It does the following:
++ Resets the colors and the masks of the blocks in the model by calling `initializeVerificationVisualization`.
++ Changes the background colors of property blocks (assume, guarantee, ensure and validator) based on the property answer. The colors meanings are explained in [property colors](https://github.com/coco-team/cocoSim2/blob/master/doc/verificationVisualization.md#property-colors)
++ Adds the following mask actions (buttons) to blocks that with falsified properties:
+  + `Display counter example as signals` which calls the function `displayCexSignals`.
+  + `Display counter example as tables` which calls the function `displayCexTables`.
+  + `Display counter example as HTML tables` which calls the function `displayCexHtmlTables`.
+  + `Generate an outer model for the counter example` which calls the function `generateModelWithSignalBuilders`.
+  + `Generate an inner model for the counter example` which calls the function `generateModelWithSignalBuilders`.
+
++ Changes the colors of subsystem blocks and contract blocks based on color of underlying properties. The colors meanings are explained in [subsystem colors](https://github.com/coco-team/cocoSim2/blob/master/doc/verificationVisualization.md#subsystem-colors)  
+
 # `src/backEnd/lustreVerify`
 [to be completed]

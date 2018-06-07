@@ -14,7 +14,7 @@ In this step complex Simulink blocks are simplified and replaced with basic bloc
 
 This step reads the contents of the preprocessed model and outputs them in json format. The IR consists of 
 
-+ ```src/frondEnd/IR/IR_Config.m```: (to be completed)
++ ```src/frondEnd/IR/IR_Config.m```: [to be completed]
 + ```src/frondEnd/IR/cocosim_IR.m```: This function creates a json file of the internal representation of the model, and returns the json representation ```json_model = COCOSIM_IR(model_path)```
 + ```src/frondEnd/IR/blocks/subsystems_struct.m```: This function recursively constructs the internal representation of subsystems or block_diagrams. ```S = subsystems_struct(file_name)``` for the IR of a simulink block.
 
@@ -22,4 +22,4 @@ This step reads the contents of the preprocessed model and outputs them in json 
    + edu.uiowa.chart.state.StateParser.parse: This function receives the label string of state and returns an object containing state actions.
    + edu.uiowa.chart.transition.TransitionParser.parse: This function receives the label string of a transition and returns an object that contains its event, condition, condition action and transition action.  
 
-The source code for ```src/frondEnd/IR/utils/ChartParser.jar``` is written in Java and is located [here](https://github.com/coco-team/cocoSim2/tree/master/src/frontEnd/IR/utils/ChartParser)
+The source code for ```src/frondEnd/IR/utils/ChartParser.jar``` is written in Java and is located [here](https://github.com/coco-team/cocoSim2/tree/master/src/frontEnd/IR/utils/ChartParser).

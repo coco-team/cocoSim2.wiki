@@ -4,7 +4,7 @@
 The main menu for CoCoSim which is displayed under `Tools` menu in Simulink. The menu has the following options:
 
 + verify
-+ Create Property: [to be completed]
++ Create Property: 
 + Verify using ... 
 + Simplifier
 + Compiler Validation (Experimental)

@@ -8,7 +8,7 @@ In this step complex Simulink blocks are simplified and replaced with basic bloc
 + ```src/frondEnd/pp/cocosim_pp.m```: processes a Simulink model in order to make it simpler for the translator. It changes complex blocks into simple blocks that are supported by the translator. The function receives three arguments:
    + file_name : the path of the mdl or slx file
    + constant_file : the path of the .m file which gives the values of constants used in the model
-   + Options: (to be completed)
+   + Options: [to be completed]
 
 ## Internal representation (IR)
 

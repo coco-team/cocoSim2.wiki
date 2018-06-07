@@ -48,8 +48,28 @@ This function receives as arguments the verification results and a map for compo
   + `Display counter example as HTML tables` which calls the function `displayCexHtmlTables`.
   + `Generate an outer model for the counter example` which calls the function `generateModelWithSignalBuilders`.
   + `Generate an inner model for the counter example` which calls the function `generateModelWithSignalBuilders`.
++ Changes the colors of subsystem blocks and contract blocks based on color of underlying properties. The colors meanings are explained in [subsystem colors](https://github.com/coco-team/cocoSim2/blob/master/doc/verificationVisualization.md#subsystem-colors).
 
-+ Changes the colors of subsystem blocks and contract blocks based on color of underlying properties. The colors meanings are explained in [subsystem colors](https://github.com/coco-team/cocoSim2/blob/master/doc/verificationVisualization.md#subsystem-colors)  
+### `displayCexSignals.m`
+This function receives 2 indices: the first for verification analysis and the second for the property in that analysis. The function displays the property counter example using signals as follows:
+
++ Reads the property structures and the counter example stored in the model workspace.
++ Determines the number time steps from the counter example. Since signals use intervals, the function increases the number of steps by one and repeating the last value of each stream.
++ Chooses random colors for each signal. 
++ Display the signals and their labels. 
+
+### `displayCexTables.m`
+This function receives 2 indices: the first for verification analysis and the second for the property in that analysis. The function displays the property counter example using tables as follows:
+
++ Reads the property structures and the counter example stored in the model workspace.
++ Flattens all nodes in the counter example which are stored recursively. 
++ Displays each node as a table starting from the last node down to the first node as follows:
+  + Sets column names to be the time steps of the counter example.
+  + Sets the row names to be the name of stream + the class(input, local, output) of the stream. 
+  + Sets the table name to be the origin path of the property
+  + Sets the data of the table to be the streams data
++ Adds a sliders to scroll up and down
+
 
 # `src/backEnd/lustreVerify`
 [to be completed]

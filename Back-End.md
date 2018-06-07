@@ -14,7 +14,7 @@ This function receives a path to Lustre file and a path to the input file for th
 
 ### `Kind2Utils.parseSimulation`
 
-`Kind2Utils.simulate` returns the raw XML output of kind2. `Kind2Utils.parseSimulation` parses the XML into MATLAB structure. 
+`Kind2Utils.simulate` returns the raw XML output of kind2. `Kind2Utils.parseSimulation` parses the XML into a MATLAB structure. 
 
 # Verification
 Currently there are 2 implementations for verification: `src/backEnd/cocoSpecVerify` and `src/backEnd/lustreVerify`. 

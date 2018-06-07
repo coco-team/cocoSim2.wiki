@@ -46,8 +46,8 @@ This function receives as arguments the verification results and a map for compo
   + `Display counter example as signals` which calls the function `displayCexSignals`.
   + `Display counter example as tables` which calls the function `displayCexTables`.
   + `Display counter example as HTML tables` which calls the function `displayCexHtmlTables`.
-  + `Generate an outer model for the counter example` which calls the function `generateModelWithSignalBuilders`.
-  + `Generate an inner model for the counter example` which calls the function `generateModelWithSignalBuilders`.
+  + `Generate an outer model for the counter example` which calls the function `generateModelWithSignalBuilders` with `level = 2`.
+  + `Generate an inner model for the counter example` which calls the function `generateModelWithSignalBuilders` with `level = 1`.
 + Changes the colors of subsystem blocks and contract blocks based on color of underlying properties. The colors meanings are explained in [subsystem colors](https://github.com/coco-team/cocoSim2/blob/master/doc/verificationVisualization.md#subsystem-colors).
 
 ### `displayCexSignals.m`
@@ -85,6 +85,22 @@ This function receives 2 indices: the first for verification analysis and the se
 + Replaces `[(property)]` with the json encoding of `property`,  and  saves the results into a temporary files. 
 + Adds the requierd css and js files to the temporary folder. 
 + Opens the html file using MATLAB Web browser. 
+
+
+### `generateModelWithSignalBuilders.m`
+This function receives 3 arguments: an index for verification analysis and another index for the property in that analysis. The third parameter `level` which determines the level of the diagram to be generated. `level = 1` means the diagram one level above the current property, and `levels = 2` means the diagram 2 levels above the current property. This function replaces the inports of the generated model with the values from the counter example as follows:
+
++ Reads the property structures and the counter example stored in the model workspace.
++ Reads the model name and shortens its length to 63 character if it is larger than that (MATLAB restriction on model names).
++ Sets the configurations of the simulation to be discrete and fixed step with one. 
++ Generates a new model and opens it
++ Copy the diagram from the specified level. 
++ Adds a signal builder to each inport. 
++ Disconnects inports from other blocks. 
++ Removes inport blocks. 
++ Adds conversion blocks for signal builders to match the type in the counter example because signal builders always generates signals of type double. 
++ Connects the signal builders with blocks which were connected to the removed inports. 
+
 
 # `src/backEnd/lustreVerify`
 [to be completed]

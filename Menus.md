@@ -47,3 +47,12 @@ This menu item appears after verification is finished, and displays verification
 This menu item appears after verification is finished. It displays the analyses performed by Kind2 for verification as check boxes and groups them by the name of the top subsystem (node). The check boxes in a group act as radio buttons (MATLAB doesn't supports radio buttons in Simulink menus). When a specific analysis is selected by the user, the model is changed to display the result of that analysis. This is achieved by calling the function [`displayVerificationResults`](https://github.com/coco-team/cocoSim2/wiki/Back-End#displayverificationresultsm).
 
 ## `MiscellaneousMenu.replaceInportsWithSignalBuilders`
+
+This menu item replaces the current inports of the diagram with string builders to enable the user to test the behavior of the model using specific input values. It does so as follows:
+
++ Reads the inport blocks in the top diagram. 
++ Reads the type of each inport after compiling the model.
++ Disconnects inports from other blocks.
++ Removes inport blocks.
++ Adds a signal builder to each inport. Adds conversion blocks for signal builders to match the inport type  because signal builders always generate signals of type double.
++ Connects the signal builders with blocks which were connected to the removed inports.

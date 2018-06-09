@@ -14,15 +14,24 @@ The main menu for CoCoSim which is displayed under `Tools` menu in Simulink. The
 
 ## VerificationMenu
 
+[to be completed]
+
 ## ValidationMenu
 
+[to be completed]
+
 ## UnsupportedBlocksMenu
+[to be completed]
 
 ## PropertyGenerationMenu
+[to be completed]
 
 ## PreprocessingMenu
+[to be completed]
 
 ## CocosimWindowMenu
+
+[to be completed]
 
 ## PreferencesMenu
 

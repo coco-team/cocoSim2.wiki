@@ -98,7 +98,7 @@ This function receives 3 arguments: an index for verification analysis and anoth
 + Adds a signal builder to each inport. 
 + Disconnects inports from other blocks. 
 + Removes inport blocks. 
-+ Adds conversion blocks for signal builders to match the type in the counter example because signal builders always generates signals of type double. 
++ Adds conversion blocks for signal builders to match the type in the counter example because signal builders always generate signals of type double. 
 + Connects the signal builders with blocks which were connected to the removed inports. 
 
 

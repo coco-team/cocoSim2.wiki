@@ -44,4 +44,6 @@ This menu item appears after verification is finished, and displays verification
 
 ### `VerificationMenu.compositionalOptions`
 
+This menu item appears after verification is finished. It displays the analyses performed by Kind2 for verification as check boxes and groups them by the name of the top subsystem (node). The check boxes in a group act as radio buttons (MATLAB doesn't supports radio buttons in Simulink menus). When a specific analysis is selected by the user, the model is changed to display the result of that analysis. This is achieved by calling the function [`displayVerificationResults`](https://github.com/coco-team/cocoSim2/wiki/Back-End#displayverificationresultsm).
+
 ## `MiscellaneousMenu.replaceInportsWithSignalBuilders`

@@ -14,7 +14,13 @@ The main menu for CoCoSim which is displayed under `Tools` menu in Simulink. The
 
 ## VerificationMenu
 
-[to be completed]
+VerificationMenu is a class that has the following static functions:
+
++ verify: starts the verification process using the options selected in preferences. It calls the function [cocosim_window](https://github.com/coco-team/cocoSim2/wiki/Gui#cocosim_window) the current model. 
++ verifyUsing: Works with [Lustre Compiler](https://github.com/coco-team/cocoSim2/wiki/Middle-End#lustre-compiler) and [Lustre Verifier](https://github.com/coco-team/cocoSim2/wiki/Back-End#srcbackendlustreverify). This menu allows the user to specify which model checker to be used in the backEnd. Currently it supports (Kind2, Zustre, and JKind). 
++ displayHtmlVerificationResults: see [below](https://github.com/coco-team/cocoSim2/wiki/Menus/_edit#verificationmenudisplayhtmlverificationresults).
+
++ compositionalOptions: see [below](https://github.com/coco-team/cocoSim2/wiki/Menus/_edit#verificationmenucompositionaloptions).
 
 ## ValidationMenu
 

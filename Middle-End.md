@@ -10,7 +10,7 @@ This implementation uses the [ir2lustre](https://github.com/coco-team/ir2lustre)
       + Translate the json (IR) into Lustre by calling the function edu.uiowa.json2lus.J2LTranslator which is located in the jar file ```src/backEnd/verification/cocoSpecVerify/utils/CocoSim_IR_Compiler-0.1-jar-with-dependencies.jar```.
       + Generate the mapping between between block names and Lustre names by calling the function j2l_trans.dumpMappingInfoToJsonFile which is located in the jar file ```src/backEnd/verification/cocoSpecVerify/utils/CocoSim_IR_Compiler-0.1-jar-with-dependencies.jar```.
 
-+ cocoSpecIRPP: This function does some preprocessing specific to the ir2lustre translator. 
++ cocoSpecIRPP: This function does some preprocessing for the IR specific to the ir2lustre translator. 
 
 ## Lustre Compiler
 [to be completed]

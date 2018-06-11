@@ -41,6 +41,13 @@ VerificationMenu is a class that has the following static functions:
 
 ## PreferencesMenu
 
+All functions related to the preferences menu are located inside the folder `src/preferences`. 
+
++ `PreferncesMenu` class contains the static functions (getMiddleEnd, getCompositionalAnalysis, getKind2Binary, getVerificationTimeout) which corresponds to menu items described [here](https://github.com/coco-team/cocoSim2/blob/master/doc/menu.md#cocosim-menu). These functions updates a variable called `CoCoSimPreferences` which is stored in `src/preferences/preferences.mat`. 
+
++ `loadCoCoSimPreferences` function loads preferences from the `src/preferences/preferences.mat` and creates defaults preferences if this file is missing. 
+
+
 ## PreContextMenu
 
 This menu is invoked when the user right clicks on an empty space in the model. 
